@@ -426,22 +426,6 @@ xgboost==3.4.1
 
 ---
 
-## 🤝 Contributing & Support
-
-### 🌟 How to Contribute
-
-1. **Fork** the repository
-2. **Branch** (`git checkout -b feature/amazing-feature`)
-3. **Commit** (`git commit -m 'Add some amazing feature'`)
-4. **Push** (`git push origin feature/amazing-feature`)
-5. **Pull Request** - we'll review and merge!
-
-### 🐛 Reporting Issues
-
-- Use the [GitHub Issues](https://github.com/harshpatelln/Churn-Predictor) tracker
-- Include: App version, Python version, OS, steps to reproduce
-- Attach: Sample CSV (if data-related), screenshots, error logs
-
 ### 📄 License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.

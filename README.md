@@ -161,7 +161,6 @@ gantt
     Campaign Cost           :a3, after, 10d
     Net Value               :a4, after, 5d
 ```
-
 </div>
 
 **Features:**

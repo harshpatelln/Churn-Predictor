@@ -157,9 +157,9 @@ gantt
     dateFormat  DD-MM-YYYY
     section Customer Groups
     Targeted Customers       :a1, 01-01-2024, 30d
-    Expected Savings         :a2, after, 15d
-    Campaign Cost           :a3, after, 10d
-    Net Value               :a4, after, 5d
+    Expected Savings         :a2, after 15d
+    Campaign Cost           :a3, after 10d
+    Net Value               :a4, after 5d
 ```
 </div>
 
